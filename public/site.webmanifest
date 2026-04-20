@@ -1,0 +1,21 @@
+{
+  "name": "WebLaunch",
+  "short_name": "WebLaunch",
+  "description": "SEO-ready business websites and landing pages for startups and small businesses.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0C45C8",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

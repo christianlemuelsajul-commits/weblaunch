@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Host: weblaunch-brand-site.vercel.app
+Sitemap: https://weblaunch-brand-site.vercel.app/sitemap.xml
