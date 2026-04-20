@@ -14,15 +14,15 @@ export default function ProjectsPage() {
       <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
         <SectionHeading
           eyebrow="Projects"
-          title="Featured WebLaunch projects that reflect our style and standard"
-          description="A refined selection of websites that showcase the modern, professional, and business-focused results WebLaunch is built to deliver across different industries."
+          title="Three featured WebLaunch projects that reflect our style and standard"
+          description="A refined selection of websites that showcase the modern, professional, and business-focused results WebLaunch is built to deliver."
         />
         <Button to="/contact" variant="secondary" className="w-full sm:w-auto">
           Start a Similar Project
         </Button>
       </div>
 
-      <div className="mt-14 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+      <div className="mt-14 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
         {projectItems.map((project) => (
           <ProjectCard key={project.title} {...project} />
         ))}

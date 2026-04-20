@@ -81,13 +81,6 @@ export const pricingPlans = [
 
 export const projectItems = [
   {
-    title: "Cafe Eight Thirty",
-    description:
-      "A polished cafe website with a clean brand presentation, clear section flow, and a mobile-friendly layout designed to showcase the business and make customer inquiries easier.",
-    category: "Cafe Website",
-    url: "https://cafeeightthirty.vercel.app/",
-  },
-  {
     title: "XRC Solution",
     description:
       "An IT infrastructure and security services website for Boracay and Aklan, highlighting CCTV installation, FDAS deployment, network infrastructure, and technical support for commercial properties.",
